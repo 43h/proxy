@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin's Tech Blog - 分享技术，记录成长</title>
+    <meta name="description" content="一个专注于云计算、DevOps 和后端开发的个人技术博客">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+<body>
+<nav class="navbar">
+    <div class="container">
+        <a href="/" class="logo">Kevin's Tech Blog</a>
+        <ul class="nav-links">
+            <li><a href="/" class="active">首页</a></li>
+            <li><a href="/archives">归档</a></li>
+            <li><a href="/about">关于</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+    <section class="hero">
+        <h1>欢迎来到我的技术博客</h1>
+        <p>专注于云计算、容器化和后端开发的实践与思考</p>
+    </section>
+
+    <section class="posts">
+        <article class="post-card">
+            <h2><a href="/posts/docker-best-practices">Docker 生产环境最佳实践总结</a></h2>
+            <div class="post-meta">
+                <time datetime="2026-03-15">2026-03-15</time>
+                <span class="tag">Docker</span>
+                <span class="tag">DevOps</span>
+            </div>
+            <p>本文总结了在生产环境中使用 Docker 的一些最佳实践，包括镜像构建优化、安全加固、日志管理和资源限制等方面的经验。</p>
+        </article>
+
+        <article class="post-card">
+            <h2><a href="/posts/go-concurrency-patterns">Go 并发模式：从 goroutine 到 pipeline</a></h2>
+            <div class="post-meta">
+                <time datetime="2026-03-02">2026-03-02</time>
+                <span class="tag">Go</span>
+                <span class="tag">并发</span>
+            </div>
+            <p>深入探讨 Go 语言中的并发模式，包括 fan-in/fan-out、pipeline、context 取消机制等，结合实际项目案例分析如何选择合适的并发策略。</p>
+        </article>
+
+        <article class="post-card">
+            <h2><a href="/posts/k8s-networking">Kubernetes 网络模型深度解析</a></h2>
+            <div class="post-meta">
+                <time datetime="2026-02-18">2026-02-18</time>
+                <span class="tag">Kubernetes</span>
+                <span class="tag">网络</span>
+            </div>
+            <p>从 Pod 网络、Service 网络到 Ingress，全面解析 Kubernetes 的网络模型，以及 CNI 插件（Calico、Flannel、Cilium）的选型对比。</p>
+        </article>
+
+        <article class="post-card">
+            <h2><a href="/posts/redis-cluster-pitfalls">Redis Cluster 踩坑记录</a></h2>
+            <div class="post-meta">
+                <time datetime="2026-02-05">2026-02-05</time>
+                <span class="tag">Redis</span>
+                <span class="tag">数据库</span>
+            </div>
+            <p>记录在 Redis Cluster 上线过程中遇到的各种问题：slot 迁移失败、内存碎片、大 key 治理、以及客户端连接池配置的经验教训。</p>
+        </article>
+    </section>
+
+    <div class="pagination">
+        <span class="current">1</span>
+        <a href="/page/2">2</a>
+        <a href="/page/3">3</a>
+        <a href="/page/2" class="next">下一页 &raquo;</a>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2024-2026 Kevin's Tech Blog. Powered by Hugo.</p>
+        <p>
+            <a href="https://github.com/kevin-dev" target="_blank">GitHub</a> &middot;
+            <a href="/rss.xml">RSS</a>
+        </p>
+    </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

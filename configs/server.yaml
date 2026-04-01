@@ -1,0 +1,13 @@
+server:
+  listen: "0.0.0.0:443"
+  tls:
+    cert: "/etc/ssl/certs/your-domain.crt"
+    key:  "/etc/ssl/private/your-domain.key"
+  ws_path: "/a3f8c912d7e4b501"
+  users:
+    - uuid: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+      name: "user1"
+
+log:
+  level: "info"
+  file: "/var/log/proxy/server.log"

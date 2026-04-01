@@ -1,0 +1,12 @@
+client:
+  socks5_listen: "127.0.0.1:1080"
+  server:
+    address: "your-domain.com:443"
+    tls: true
+    ws_path: "/a3f8c912d7e4b501"
+    uuid: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    tls_fingerprint: "chrome"
+
+log:
+  level: "info"
+  file: "./client.log"
